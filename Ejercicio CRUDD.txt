@@ -1,0 +1,43 @@
+Sistema de Gestion de Biblioteca Municipal
+
+- Arquitectura y Login:
+
+- Arquitectura Modelos - Vistas - Hecho
+- Crear login (inicio dependiendo del rol) y encriptar las contraseñas - Daniel 
+
+- Roles : - BD
+
+ - Administrador: Acceso completo al sistema y gestion de usuario y asignaciones
+ - Bibliotecario: Gestion de prestamos, devoluciones, consulta de disponibilidad y historico de prestamos
+
+- CRUD : 
+
+ - Gestion de libros (registrar, actualizar y bajas) - Eli 
+ - Administracion de usuarios ( registro, actualizacion de datos) - Daniel 
+ - Control de Prestamos y Devoluciones - Daniel
+ - Gestion de Categorìas y Editoriales - Eli
+
+- Permisos por rol: BD
+
+ - Administrador: Gestionar todo el inventario, usuarios y asignar permisos.
+ - Bibliotecario: Registrar préstamos, devoluciones, gestionar multas, consultar disponibilidad y visualizar su historial de prestamos.
+
+- Base de datos (tablas): - Daniel
+
+ - Usuario
+ - Rol
+ - Libro
+ - Categoria
+ - Editorial
+ - Prestamo
+
+- Cosas extras:
+ 
+ - Diagrama E-R - Eli
+ - Diagrama C-U - Daniel
+ - Diseño responsive e intuitivo
+ - Try-Catch para las BD
+ - Repo de GitHub
+ - Base de datos organizada y comentada
+ - Experiencia de usuario optimizada para diferentes roles
+ - Reportes (ej. Libros prestados)
