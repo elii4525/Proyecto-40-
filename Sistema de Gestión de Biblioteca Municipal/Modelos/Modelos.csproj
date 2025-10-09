@@ -62,11 +62,21 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="ConexionDB\Conexion.cs" />
+    <Compile Include="Entidades\Autor.cs" />
+    <Compile Include="Entidades\Categoria.cs" />
+    <Compile Include="Entidades\DetallePrestamo.cs" />
+    <Compile Include="Entidades\Devolucion.cs" />
+    <Compile Include="Entidades\Editorial.cs" />
+    <Compile Include="Entidades\Libro.cs" />
+    <Compile Include="Entidades\LibroAutor.cs" />
+    <Compile Include="Entidades\LibroCategoria.cs" />
+    <Compile Include="Entidades\Multa.cs" />
+    <Compile Include="Entidades\Prestamo.cs" />
+    <Compile Include="Entidades\Rol.cs" />
+    <Compile Include="Entidades\Usuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Entidades\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <None Include="packages.config" />
   </ItemGroup>

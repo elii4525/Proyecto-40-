@@ -10,8 +10,8 @@ namespace Modelos.ConexionDB
 {
     public class Conexion
     {
-        private static string servidor = "";
-        private static string baseDatos = "";
+        private static string servidor = "DESKTOP-JVGVM0A\\SQLEXPRESS";
+        private static string baseDatos = "SGBM2A";
 
         public static SqlConnection Conectar()
         {

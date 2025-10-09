@@ -78,8 +78,55 @@ idPrestamo int identity (1,1) primary key,
 duracion varchar (100) not null,
 fechaInicio date not null,
 fechaEntrega date not null,
-id_libro int,
 id_usuario int,
-foreign key (id_libro) references Libro(idLibro),
-foreign key (id_autor) references Autor(idAutor));
+foreign key (id_usuario) references Usuario(idUsuario));
 GO 
+
+---TABLA INTERMEDIA
+create table DetallePrestamo (
+id_libro int,
+id_Prestamo int,
+cantidadLibro int not null default 1,
+estadoLibro varchar (20),
+foreign key (id_libro) references Libro (idLibro),
+foreign key (id_Prestamo) references Prestamo(idPrestamo) on delete cascade);
+GO
+
+create table Multa (
+idMulta int identity (1,1) primary key,
+fecha date not null,
+monto decimal (8,2) not null,
+causa varchar (100),
+id_prestamo int,
+foreign key (id_prestamo) references Prestamo(idPrestamo) On delete cascade);
+GO
+
+create table Devolucion (
+idDevolucion int identity (1,1) primary key,
+fecha date not null,
+causa varchar (100),
+estadoEntrega varchar (30) not null,
+id_prestamo int,
+foreign key (id_prestamo) references Prestamo(idPrestamo) on delete cascade);
+GO 
+
+select *from Usuario
+Select *from Rol
+Select *from Categoria
+Select *from Editorial
+Select *from Devolucion
+Select *from Multa
+Select *from DetallePrestamo
+Select *from Prestamo
+Select *from Libro
+Select *from LibroAutor
+Select *from Autor 
+Select *from LibroCategoria
+GO
+
+--CONSULTAS
+Select idCategoria as Código, nombreCategoria as Nombre from Categoria
+GO 
+
+Select idEditorial as Código, nombre as Nombre from Editorial
+GO
