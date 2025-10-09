@@ -130,3 +130,58 @@ GO
 
 Select idEditorial as Código, nombre as Nombre from Editorial
 GO
+
+Select idAutor as Código, nombre as Nombre, apellido as Apellido, fechaNacimiento 
+as [Fecha de Nacimiento], nacionalidad as Nacionalidad from Autor
+GO
+
+--ESTA VISTA ES PARA EL DGV DE DEVOLUCIONES
+create view CargaDevoluciones AS
+Select idDevolucion as Código, fecha as Fecha, causa as Causa, estadoEntrega as [Estado del libro],
+nombre as [Usuario] from Devolucion
+Inner Join 
+Prestamo as p ON p.idPrestamo = Devolucion.id_prestamo
+Inner Join 
+Usuario as u ON u.idUsuario = p.id_usuario
+GO
+
+---VISTA DEL JOIN ANTERIOR (para la consulta en c#)
+Select *from CargaDevoluciones;
+GO
+
+Create view CargaLibros AS
+Select idLibro as Código, isbn as ISBN, titulo as Título, paginas as [Número de Páginas], 
+fechaPublicacion as [Fecha de Publicación], nombre from Libro
+Inner Join 
+Editorial as e ON e.idEditorial = Libro.id_editorial
+GO
+
+Select *from CargaLibros;
+GO
+
+
+---Es para que salgan la cantidad de prestamos pendientes en el dgv Usuario
+SELECT 
+    u.idUsuario,
+    u.nombre,
+    u.apellido,
+    u.dui,
+    u.fechaDeNacimiento,
+    u.direccion,
+    u.correo,
+    u.contraseña,
+    COUNT(CASE WHEN d.idDevolucion IS NULL THEN 1 END) AS prestamosPendientes,
+    u.id_rol
+FROM Usuario u
+LEFT JOIN Prestamo p ON p.id_usuario = u.idUsuario
+LEFT JOIN Devolucion d ON d.id_prestamo = p.idPrestamo
+GROUP BY 
+    u.idUsuario,
+    u.nombre,
+    u.apellido,
+    u.dui,
+    u.fechaDeNacimiento,
+    u.direccion,
+    u.correo,
+    u.contraseña,
+    u.id_rol;

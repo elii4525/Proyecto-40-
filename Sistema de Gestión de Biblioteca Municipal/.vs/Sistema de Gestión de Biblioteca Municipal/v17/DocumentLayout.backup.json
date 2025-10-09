@@ -3,68 +3,68 @@
   "WorkspaceRootPath": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\libroautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\libroautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\multa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\multa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\devolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\devolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\detalleprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\detalleprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\editorial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\devolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\devolucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\libroautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\libroautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\conexiondb\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\conexiondb\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\conexiondb\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\vistas\\formularios\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\vistas\\formularios\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\vistas\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\vistas\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\vistas\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\vistas\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|solutionrelative:vistas\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\rol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\prestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\multa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\multa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\librocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\modelos\\entidades\\librocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\librocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|c:\\users\\estudiante\\desktop\\proyecto-40-\\sistema de gesti\u00F3n de biblioteca municipal\\modelos\\entidades\\detalleprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6A272539-13A9-494E-B3F9-DFDA4C717322}|Modelos\\Modelos.csproj|solutionrelative:modelos\\entidades\\detalleprestamo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CB9A90C2-FFC9-48E1-938B-722FC6B6AE2D}|Vistas\\Vistas.csproj|C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\vistas\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -78,43 +78,18 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 12,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "frmUsuario.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmUsuario.cs",
-              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmUsuario.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmUsuario.cs [Dise\u00F1o]",
-              "RelativeToolTip": "Vistas\\Formularios\\frmUsuario.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T16:57:24.895Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "frmMenu.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmMenu.cs",
-              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmMenu.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmMenu.cs [Dise\u00F1o]",
-              "RelativeToolTip": "Vistas\\Formularios\\frmMenu.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T16:54:38.709Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "frmLogin.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmLogin.cs",
               "RelativeDocumentMoniker": "Vistas\\Formularios\\frmLogin.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmLogin.cs [Dise\u00F1o]",
               "RelativeToolTip": "Vistas\\Formularios\\frmLogin.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T16:54:00.774Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2025-10-09T16:54:00.774Z"
             },
             {
               "$type": "Document",
@@ -131,7 +106,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 4,
               "Title": "Prestamo.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Prestamo.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Prestamo.cs",
@@ -144,7 +119,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "Conexion.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\ConexionDB\\Conexion.cs",
               "RelativeDocumentMoniker": "Modelos\\ConexionDB\\Conexion.cs",
@@ -152,12 +127,11 @@
               "RelativeToolTip": "Modelos\\ConexionDB\\Conexion.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T20:14:20.22Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-18T20:14:20.22Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Categoria.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Categoria.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Categoria.cs",
@@ -170,46 +144,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
               "Title": "Autor.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Autor.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Autor.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Autor.cs",
               "RelativeToolTip": "Modelos\\Entidades\\Autor.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAC1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-09T15:56:19.547Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "Devolucion.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Devolucion.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Devolucion.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Devolucion.cs",
               "RelativeToolTip": "Modelos\\Entidades\\Devolucion.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-09T15:50:23.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Libro.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Libro.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Libro.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Libro.cs",
               "RelativeToolTip": "Modelos\\Entidades\\Libro.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-09T15:48:05.768Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 3,
               "Title": "LibroAutor.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\LibroAutor.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\LibroAutor.cs",
@@ -222,7 +196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 7,
               "Title": "Multa.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Multa.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Multa.cs",
@@ -235,20 +209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "LibroCategoria.cs",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\LibroCategoria.cs",
-              "RelativeDocumentMoniker": "Modelos\\Entidades\\LibroCategoria.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\LibroCategoria.cs",
-              "RelativeToolTip": "Modelos\\Entidades\\LibroCategoria.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T16:32:24.107Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 9,
               "Title": "DetallePrestamo.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\DetallePrestamo.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\DetallePrestamo.cs",
@@ -261,29 +222,63 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 6,
+              "Title": "Rol.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Rol.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\Rol.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Rol.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\Rol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T15:47:38.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Usuario.cs",
               "RelativeDocumentMoniker": "Modelos\\Entidades\\Usuario.cs",
               "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Usuario.cs",
               "RelativeToolTip": "Modelos\\Entidades\\Usuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-09T15:47:47.727Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Rol.cs",
-              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Rol.cs",
-              "RelativeDocumentMoniker": "Modelos\\Entidades\\Rol.cs",
-              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\Rol.cs",
-              "RelativeToolTip": "Modelos\\Entidades\\Rol.cs",
+              "DocumentIndex": 13,
+              "Title": "frmMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmMenu.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Formularios\\frmMenu.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:54:38.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmUsuario.cs",
+              "RelativeDocumentMoniker": "Vistas\\Formularios\\frmUsuario.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Vistas\\Formularios\\frmUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Vistas\\Formularios\\frmUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T16:57:24.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LibroCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\LibroCategoria.cs",
+              "RelativeDocumentMoniker": "Modelos\\Entidades\\LibroCategoria.cs",
+              "ToolTip": "C:\\Users\\Estudiante\\Desktop\\Proyecto-40-\\Sistema de Gesti\u00F3n de Biblioteca Municipal\\Modelos\\Entidades\\LibroCategoria.cs",
+              "RelativeToolTip": "Modelos\\Entidades\\LibroCategoria.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-09T15:47:38.916Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-09T16:32:24.107Z"
             },
             {
               "$type": "Document",
