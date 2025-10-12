@@ -80,14 +80,7 @@ CREATE TABLE Libro (
 );
 GO
 
-CREATE TABLE LibroCategoria (
-    id_libro INT,
-    id_categoria INT,
-    PRIMARY KEY (id_libro, id_categoria),
-    FOREIGN KEY (id_libro) REFERENCES Libro(idLibro),
-    FOREIGN KEY (id_categoria) REFERENCES Categoria(idCategoria)
-);
-GO
+
 
 CREATE TABLE Prestamo (
     idPrestamo INT IDENTITY(1,1) PRIMARY KEY,
@@ -230,6 +223,33 @@ GO
 -- PROCEDIMIENTOS ALMACENADOS
 -- ============================================================
 
+
+CREATE PROCEDURE sp_insertarPrimerUsuario
+    @nombre VARCHAR(30),
+    @apellido VARCHAR(30),
+    @dui VARCHAR(10),
+    @fechaDeNacimiento DATE,
+    @correo VARCHAR(80),
+    @contraseña VARCHAR(250)
+AS
+BEGIN
+    DECLARE @idRolAdmin INT;
+    SELECT @idRolAdmin = idRol FROM Rol WHERE nombreRol = 'Administrador';
+
+    INSERT INTO Usuario (nombre, apellido, dui, fechaDeNacimiento, correo, contraseña, id_rol)
+    VALUES (@nombre, @apellido, @dui, @fechaDeNacimiento, @correo, @contraseña, @idRolAdmin);
+END;
+GO
+
+CREATE PROCEDURE sp_existeUsuario
+AS
+BEGIN
+    SELECT COUNT(*) 
+    FROM Usuario
+    WHERE id_rol = (SELECT idRol FROM Rol WHERE nombreRol = 'Administrador');
+END;
+GO
+
 CREATE PROCEDURE sp_buscarDisponibilidad
     @titulo NVARCHAR(100) = NULL
 AS
@@ -269,7 +289,6 @@ SELECT * FROM Categoria;
 SELECT * FROM Editorial;
 SELECT * FROM Autor;
 SELECT * FROM Libro;
-SELECT * FROM LibroCategoria;
 SELECT * FROM Prestamo;
 SELECT * FROM DetallePrestamo;
 SELECT * FROM Devolucion;
@@ -280,3 +299,19 @@ SELECT * FROM vw_UsuariosPrestamosPendientes;
 SELECT * FROM LibroDisponibilidad;
 SELECT * FROM vw_LibrosDisponibles;
 GO
+
+
+SELECT 
+                    l.idLibro AS Código,
+                    l.isbn AS ISBN,
+                    l.titulo AS Título,
+                    l.paginas AS [Número de Páginas],
+                    l.stock AS Stock,
+                    l.fechaPublicacion AS [Fecha de Publicación],
+                    e.nombre AS Editorial,
+                    a.nombre + ' ' + a.apellido AS Autor,
+                    c.nombreCategoria AS Categoría
+                FROM Libro l
+                INNER JOIN Editorial e ON e.idEditorial = l.id_editorial
+                INNER JOIN Autor a ON a.idAutor = l.id_autor
+                INNER JOIN Categoria c ON c.idCategoria = l.id_categoria
