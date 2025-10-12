@@ -1,11 +1,12 @@
 ﻿using Modelos.ConexionDB;
 using System;
 using System.Collections.Generic;
-using System.Data.SqlClient;
 using System.Data;
+using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 
 namespace Modelos.Entidades
 {
@@ -26,5 +27,46 @@ namespace Modelos.Entidades
             add.Fill(dt);
             return dt;
         }
+
+        public bool EliminarEditorial(int idEditorial)
+        {
+            try
+            {
+                using (SqlConnection con = Conexion.Conectar())
+                {
+                    string query = "DELETE FROM Editorial WHERE idEditorial = @id";
+                    SqlCommand cmd = new SqlCommand(query, con);
+                    cmd.Parameters.AddWithValue("@id", idEditorial);
+
+                    int filasAfectadas = cmd.ExecuteNonQuery();
+                    return filasAfectadas > 0;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al eliminar la editorial: " + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return false;
+            }
+        }
+
+        public bool InsertarEditorial()
+        {
+            try
+            {
+                SqlConnection con = Conexion.Conectar();
+                {
+                    string query = "INSERT INTO Editorial (nombre) VALUES (@nombre)";
+                    SqlCommand cmd = new SqlCommand(query, con);
+                    cmd.Parameters.AddWithValue("@nombre", Nombre);
+                    return cmd.ExecuteNonQuery() > 0;
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al insertar editorial: " + ex.Message);
+                return false;
+            }
+        }
+
     }
 }

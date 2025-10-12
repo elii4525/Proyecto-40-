@@ -68,8 +68,6 @@
     <Compile Include="Entidades\Devolucion.cs" />
     <Compile Include="Entidades\Editorial.cs" />
     <Compile Include="Entidades\Libro.cs" />
-    <Compile Include="Entidades\LibroAutor.cs" />
-    <Compile Include="Entidades\LibroCategoria.cs" />
     <Compile Include="Entidades\Multa.cs" />
     <Compile Include="Entidades\Prestamo.cs" />
     <Compile Include="Entidades\Rol.cs" />

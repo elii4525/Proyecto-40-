@@ -1,166 +1,167 @@
--- Sistema de Gestion de Biblioteca Municipal
-create database SGBM2A
-go
-use SGBM2A
-go
+-- ============================================================
+-- SISTEMA DE GESTIÓN DE BIBLIOTECA MUNICIPAL (SGBM2AS)
+-- ============================================================
+USE master;
+GO
 
--- Tablas
-create table Rol (
-idRol int identity(1, 1) primary key,
-nombreRol varchar(20),
-descripcionRol varchar(100)
+IF DB_ID('SGBM2AS') IS NOT NULL
+BEGIN
+    ALTER DATABASE SGBM2AS SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
+    DROP DATABASE SGBM2AS;
+END;
+GO
+
+CREATE DATABASE SGBM2AS;
+GO
+USE SGBM2AS;
+GO
+
+
+-- ============================================================
+-- TABLAS PRINCIPALES
+-- ============================================================
+
+CREATE TABLE Rol (
+    idRol INT IDENTITY(1, 1) PRIMARY KEY,
+    nombreRol VARCHAR(20),
+    descripcionRol VARCHAR(100)
 );
-GO 
+GO
 
-create table Usuario (
-idUsuario int identity(1, 1) primary key,
-nombre varchar(30) not null,
-apellido varchar(30) not null,
-dui varchar (10) unique not null,
-fechaDeNacimiento date not null,
-direccion varchar (150),
-correo varchar (80) unique not null,
-contraseña varchar (250),
-cantidadPrestamos int not null default 0,
-id_rol int,
-foreign key (id_rol) references Rol(idRol)
+CREATE TABLE Usuario (
+    idUsuario INT IDENTITY(1, 1) PRIMARY KEY,
+    nombre VARCHAR(30) NOT NULL,
+    apellido VARCHAR(30) NOT NULL,
+    dui VARCHAR(10) UNIQUE NOT NULL,
+    fechaDeNacimiento DATE NOT NULL,
+    direccion VARCHAR(150),
+    correo VARCHAR(80) UNIQUE NOT NULL,
+    contraseña VARCHAR(250),
+    cantidadPrestamos INT NOT NULL DEFAULT 0,
+    id_rol INT,
+    FOREIGN KEY (id_rol) REFERENCES Rol(idRol)
 );
-GO 
-
-create table Categoria (
-idCategoria int identity (1,1) primary key,
-nombreCategoria varchar (30) not null);
 GO
 
-create table Editorial (
-idEditorial int identity (1,1) primary key,
-nombre varchar (30) not null);
+CREATE TABLE Categoria (
+    idCategoria INT IDENTITY(1,1) PRIMARY KEY,
+    nombreCategoria VARCHAR(30) NOT NULL
+);
 GO
 
-create table Libro (
-idLibro int identity (1,1) primary key,
-isbn varchar (20) not null unique,
-titulo varchar (30) not null,
-paginas int not null,
-fechaPublicacion date, 
-id_editorial int,
-Foreign key (id_editorial) references Editorial(idEditorial) ON DELETE CASCADE);
+CREATE TABLE Editorial (
+    idEditorial INT IDENTITY(1,1) PRIMARY KEY,
+    nombre VARCHAR(30) NOT NULL
+);
 GO
 
----TABLA INTERMEDIA
-create table LibroCategoria (
-id_libro int,
-id_categoria int,
-Primary key (id_libro, id_categoria),
-foreign key (id_libro) references Libro(idLibro) ON DELETE CASCADE,
-foreign key (id_categoria) references Categoria (idCategoria) ON DELETE CASCADE);
+CREATE TABLE Autor (
+    idAutor INT IDENTITY(1,1) PRIMARY KEY,
+    nombre VARCHAR(30) NOT NULL,
+    apellido VARCHAR(30) NOT NULL,
+    fechaNacimiento DATE NOT NULL,
+    nacionalidad VARCHAR(40) NOT NULL
+);
 GO
 
-create table Autor (
-idAutor int identity (1,1) primary key,
-nombre varchar (30) not null,
-apellido varchar (30) not null,
-fechaNacimiento date not null,
-nacionalidad varchar (40) not null);
-GO 
-
----TABLA INTERMEDIA
-create table LibroAutor (
-id_libro int,
-id_autor int,
-primary key (id_libro, id_autor),
-foreign key (id_libro) references Libro(idLibro) ON DELETE CASCADE,
-foreign key (id_autor) references Autor(idAutor) ON DELETE CASCADE);
+CREATE TABLE Libro (
+    idLibro INT IDENTITY(1,1) PRIMARY KEY,
+    isbn VARCHAR(20) NOT NULL UNIQUE,
+    titulo VARCHAR(30) NOT NULL,
+    paginas INT NOT NULL,
+    stock INT NOT NULL DEFAULT 1,
+    fechaPublicacion DATE,
+    id_editorial INT,
+    id_autor INT,
+    id_categoria INT,
+    FOREIGN KEY (id_categoria) REFERENCES Categoria(idCategoria) ON DELETE CASCADE,
+    FOREIGN KEY (id_autor) REFERENCES Autor(idAutor),
+    FOREIGN KEY (id_editorial) REFERENCES Editorial(idEditorial) ON DELETE CASCADE
+);
 GO
 
-create table Prestamo (
-idPrestamo int identity (1,1) primary key,
-duracion varchar (100) not null,
-fechaInicio date not null,
-fechaEntrega date not null,
-id_usuario int,
-foreign key (id_usuario) references Usuario(idUsuario));
-GO 
-
----TABLA INTERMEDIA
-create table DetallePrestamo (
-id_libro int,
-id_Prestamo int,
-cantidadLibro int not null default 1,
-estadoLibro varchar (20),
-foreign key (id_libro) references Libro (idLibro),
-foreign key (id_Prestamo) references Prestamo(idPrestamo) on delete cascade);
+CREATE TABLE LibroCategoria (
+    id_libro INT,
+    id_categoria INT,
+    PRIMARY KEY (id_libro, id_categoria),
+    FOREIGN KEY (id_libro) REFERENCES Libro(idLibro),
+    FOREIGN KEY (id_categoria) REFERENCES Categoria(idCategoria)
+);
 GO
 
-create table Multa (
-idMulta int identity (1,1) primary key,
-fecha date not null,
-monto decimal (8,2) not null,
-causa varchar (100),
-id_prestamo int,
-foreign key (id_prestamo) references Prestamo(idPrestamo) On delete cascade);
+CREATE TABLE Prestamo (
+    idPrestamo INT IDENTITY(1,1) PRIMARY KEY,
+    duracion VARCHAR(100) NOT NULL,
+    fechaInicio DATE NOT NULL,
+    fechaEntrega DATE NOT NULL,
+    id_usuario INT,
+    FOREIGN KEY (id_usuario) REFERENCES Usuario(idUsuario)
+);
 GO
 
-create table Devolucion (
-idDevolucion int identity (1,1) primary key,
-fecha date not null,
-causa varchar (100),
-estadoEntrega varchar (30) not null,
-id_prestamo int,
-foreign key (id_prestamo) references Prestamo(idPrestamo) on delete cascade);
-GO 
-
-select *from Usuario
-Select *from Rol
-Select *from Categoria
-Select *from Editorial
-Select *from Devolucion
-Select *from Multa
-Select *from DetallePrestamo
-Select *from Prestamo
-Select *from Libro
-Select *from LibroAutor
-Select *from Autor 
-Select *from LibroCategoria
+CREATE TABLE DetallePrestamo (
+    id_libro INT,
+    id_Prestamo INT,
+    cantidadLibro INT NOT NULL DEFAULT 1,
+    estadoLibro VARCHAR(20),
+    FOREIGN KEY (id_libro) REFERENCES Libro(idLibro),
+    FOREIGN KEY (id_Prestamo) REFERENCES Prestamo(idPrestamo) ON DELETE CASCADE
+);
 GO
 
---CONSULTAS
-Select idCategoria as Código, nombreCategoria as Nombre from Categoria
-GO 
-
-Select idEditorial as Código, nombre as Nombre from Editorial
+CREATE TABLE Multa (
+    idMulta INT IDENTITY(1,1) PRIMARY KEY,
+    fecha DATE NOT NULL,
+    monto DECIMAL(8,2) NOT NULL,
+    causa VARCHAR(100),
+    id_prestamo INT,
+    FOREIGN KEY (id_prestamo) REFERENCES Prestamo(idPrestamo) ON DELETE CASCADE
+);
 GO
 
-Select idAutor as Código, nombre as Nombre, apellido as Apellido, fechaNacimiento 
-as [Fecha de Nacimiento], nacionalidad as Nacionalidad from Autor
+CREATE TABLE Devolucion (
+    idDevolucion INT IDENTITY(1,1) PRIMARY KEY,
+    fecha DATE NOT NULL,
+    causa VARCHAR(100),
+    estadoEntrega VARCHAR(30) NOT NULL,
+    id_prestamo INT,
+    FOREIGN KEY (id_prestamo) REFERENCES Prestamo(idPrestamo) ON DELETE CASCADE
+);
 GO
 
---ESTA VISTA ES PARA EL DGV DE DEVOLUCIONES
-create view CargaDevoluciones AS
-Select idDevolucion as Código, fecha as Fecha, causa as Causa, estadoEntrega as [Estado del libro],
-nombre as [Usuario] from Devolucion
-Inner Join 
-Prestamo as p ON p.idPrestamo = Devolucion.id_prestamo
-Inner Join 
-Usuario as u ON u.idUsuario = p.id_usuario
+-- ============================================================
+-- VISTAS
+-- ============================================================
+
+-- Vista: CargaDevoluciones
+CREATE VIEW CargaDevoluciones AS
+SELECT 
+    idDevolucion AS Código, 
+    fecha AS Fecha, 
+    causa AS Causa, 
+    estadoEntrega AS [Estado del libro],
+    nombre AS [Usuario] 
+FROM Devolucion
+INNER JOIN Prestamo AS p ON p.idPrestamo = Devolucion.id_prestamo
+INNER JOIN Usuario AS u ON u.idUsuario = p.id_usuario;
 GO
 
----VISTA DEL JOIN ANTERIOR (para la consulta en c#)
-Select *from CargaDevoluciones;
+-- Vista: CargaLibros
+CREATE VIEW CargaLibros AS
+SELECT 
+    idLibro AS Código, 
+    isbn AS ISBN, 
+    titulo AS Título, 
+    stock AS Stock, 
+    paginas AS [Número de Páginas], 
+    fechaPublicacion AS [Fecha de Publicación], 
+    nombre 
+FROM Libro
+INNER JOIN Editorial AS e ON e.idEditorial = Libro.id_editorial;
 GO
 
-Create view CargaLibros AS
-Select idLibro as Código, isbn as ISBN, titulo as Título, paginas as [Número de Páginas], 
-fechaPublicacion as [Fecha de Publicación], nombre from Libro
-Inner Join 
-Editorial as e ON e.idEditorial = Libro.id_editorial
-GO
-
-Select *from CargaLibros;
-GO
-
-
----Es para que salgan la cantidad de prestamos pendientes en el dgv Usuario
+-- Vista: Usuario con préstamos pendientes
+CREATE VIEW vw_UsuariosPrestamosPendientes AS
 SELECT 
     u.idUsuario,
     u.nombre,
@@ -171,8 +172,9 @@ SELECT
     u.correo,
     u.contraseña,
     COUNT(CASE WHEN d.idDevolucion IS NULL THEN 1 END) AS prestamosPendientes,
-    u.id_rol
+    nombreRol AS Rol
 FROM Usuario u
+INNER JOIN Rol AS r ON r.idRol = u.id_rol
 LEFT JOIN Prestamo p ON p.id_usuario = u.idUsuario
 LEFT JOIN Devolucion d ON d.id_prestamo = p.idPrestamo
 GROUP BY 
@@ -184,4 +186,97 @@ GROUP BY
     u.direccion,
     u.correo,
     u.contraseña,
-    u.id_rol;
+    r.nombreRol;
+GO
+
+-- Vista: LibroDisponibilidad
+CREATE VIEW LibroDisponibilidad AS
+SELECT 
+    l.idLibro AS Código,
+    l.isbn AS ISBN,
+    l.titulo AS Título,
+    l.paginas AS [Cantidad de Páginas],
+    l.stock AS Stock,
+    l.fechaPublicacion AS [Fecha de Publicacion],
+    l.stock - ISNULL(SUM(CASE WHEN d.idDevolucion IS NULL THEN dp.cantidadLibro END), 0) AS cantidadDisponible
+FROM Libro l
+LEFT JOIN DetallePrestamo dp ON dp.id_libro = l.idLibro
+LEFT JOIN Prestamo p ON p.idPrestamo = dp.id_Prestamo
+LEFT JOIN Devolucion d ON d.id_prestamo = p.idPrestamo
+GROUP BY l.idLibro, l.titulo, l.stock, l.isbn, l.paginas, l.fechaPublicacion
+HAVING (l.stock - ISNULL(SUM(CASE WHEN d.idDevolucion IS NULL THEN dp.cantidadLibro END), 0)) > 0;
+GO
+
+-- Vista: vw_LibrosDisponibles
+CREATE VIEW vw_LibrosDisponibles AS
+SELECT 
+    l.idLibro AS IdLibro,
+    l.titulo AS Título,
+    l.stock AS StockTotal,
+    (l.stock - ISNULL(SUM(CASE 
+                            WHEN d.idDevolucion IS NULL 
+                            THEN dp.cantidadLibro 
+                            ELSE 0 
+                          END), 0)
+    ) AS Disponibles
+FROM Libro l
+LEFT JOIN DetallePrestamo dp ON dp.id_libro = l.idLibro
+LEFT JOIN Prestamo p ON p.idPrestamo = dp.id_Prestamo
+LEFT JOIN Devolucion d ON d.id_prestamo = p.idPrestamo
+GROUP BY l.idLibro, l.titulo, l.stock;
+GO
+
+-- ============================================================
+-- PROCEDIMIENTOS ALMACENADOS
+-- ============================================================
+
+CREATE PROCEDURE sp_buscarDisponibilidad
+    @titulo NVARCHAR(100) = NULL
+AS
+BEGIN
+    SELECT 
+        l.idLibro,
+        l.titulo,
+        l.stock AS StockTotal,
+        (l.stock - ISNULL(SUM(CASE 
+                                WHEN d.idDevolucion IS NULL 
+                                THEN dp.cantidadLibro 
+                                ELSE 0 
+                              END), 0)
+        ) AS Disponibles
+    FROM Libro l
+    LEFT JOIN DetallePrestamo dp ON dp.id_libro = l.idLibro
+    LEFT JOIN Prestamo p ON p.idPrestamo = dp.id_Prestamo
+    LEFT JOIN Devolucion d ON d.id_prestamo = p.idPrestamo
+    WHERE @titulo IS NULL OR l.titulo LIKE '%' + @titulo + '%'
+    GROUP BY l.idLibro, l.titulo, l.stock;
+END;
+GO
+
+INSERT INTO Rol (nombreRol, descripcionRol)
+VALUES 
+('Administrador', 'Acceso total al sistema'),
+('Bibliotecario', 'Gestiona préstamos, multas y devoluciones'),
+('Usuario', 'Solo uso para seleccionar en préstamos o devoluciones');
+
+-- ============================================================
+-- CONSULTAS DE PRUEBA
+-- ============================================================
+
+SELECT * FROM Usuario;
+SELECT * FROM Rol;
+SELECT * FROM Categoria;
+SELECT * FROM Editorial;
+SELECT * FROM Autor;
+SELECT * FROM Libro;
+SELECT * FROM LibroCategoria;
+SELECT * FROM Prestamo;
+SELECT * FROM DetallePrestamo;
+SELECT * FROM Devolucion;
+SELECT * FROM Multa;
+SELECT * FROM CargaDevoluciones;
+SELECT * FROM CargaLibros;
+SELECT * FROM vw_UsuariosPrestamosPendientes;
+SELECT * FROM LibroDisponibilidad;
+SELECT * FROM vw_LibrosDisponibles;
+GO

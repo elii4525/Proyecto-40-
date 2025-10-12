@@ -1,36 +1,47 @@
-﻿using Modelos.ConexionDB;
-using System;
-using System.Collections.Generic;
+﻿using System;
 using System.Data.SqlClient;
-using System.Data;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Modelos.Entidades
 {
     public class Devolucion
     {
-        private int idDevolucion;
-        private DateTime fecha;
-        private string causa;
-        private string estadoEntrega;
-        private int id_Prestamo;
+        public int IdDevolucion { get; set; }
+        public int IdPrestamo { get; set; }
+        public DateTime Fecha { get; set; }
+        public string Causa { get; set; }
+        public string EstadoEntrega { get; set; }
 
-        public int IdDevolucion { get => idDevolucion; set => idDevolucion = value; }
-        public DateTime Fecha { get => fecha; set => fecha = value; }
-        public string Causa { get => causa; set => causa = value; }
-        public string EstadoEntrega { get => estadoEntrega; set => estadoEntrega = value; }
-        public int Id_Prestamo { get => id_Prestamo; set => id_Prestamo = value; }
-
-        public static DataTable CargarDevoluciones()
+        public bool InsertarDevolucion()
         {
-            SqlConnection con = Conexion.Conectar();
-            string comando = "Select *from CargaDevoluciones;";
-            SqlDataAdapter add = new SqlDataAdapter(comando, con);
-            DataTable dt = new DataTable();
-            add.Fill(dt);
-            return dt;
+            using (SqlConnection conexion = ConexionDB.Conexion.Conectar())
+            {
+                string query = @"INSERT INTO Devolucion (idPrestamo, fecha, causa, estadoEntrega)
+                                 VALUES (@idPrestamo, @fecha, @causa, @estadoEntrega)";
+
+                SqlCommand cmd = new SqlCommand(query, conexion);
+                cmd.Parameters.AddWithValue("@idPrestamo", IdPrestamo);
+                cmd.Parameters.AddWithValue("@fecha", Fecha);
+                cmd.Parameters.AddWithValue("@causa", Causa);
+                cmd.Parameters.AddWithValue("@estadoEntrega", EstadoEntrega);
+
+                int filas = cmd.ExecuteNonQuery();
+
+                // También puedes actualizar el estado del préstamo si se desea
+                SqlCommand cmd2 = new SqlCommand("UPDATE Prestamo SET estado = 'Devuelto' WHERE idPrestamo = @idPrestamo", conexion);
+                cmd2.Parameters.AddWithValue("@idPrestamo", IdPrestamo);
+                cmd2.ExecuteNonQuery();
+
+                // Y sumar stock al libro correspondiente
+                SqlCommand cmd3 = new SqlCommand(@"
+                    UPDATE Libro 
+                    SET stock = stock + 1
+                    WHERE idLibro IN (SELECT idLibro FROM DetallePrestamo WHERE idPrestamo = @idPrestamo)", conexion);
+                cmd3.Parameters.AddWithValue("@idPrestamo", IdPrestamo);
+                cmd3.ExecuteNonQuery();
+
+                return filas > 0;
+            }
         }
     }
 }
+
