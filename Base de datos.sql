@@ -299,19 +299,3 @@ SELECT * FROM vw_UsuariosPrestamosPendientes;
 SELECT * FROM LibroDisponibilidad;
 SELECT * FROM vw_LibrosDisponibles;
 GO
-
-
-SELECT 
-                    l.idLibro AS Código,
-                    l.isbn AS ISBN,
-                    l.titulo AS Título,
-                    l.paginas AS [Número de Páginas],
-                    l.stock AS Stock,
-                    l.fechaPublicacion AS [Fecha de Publicación],
-                    e.nombre AS Editorial,
-                    a.nombre + ' ' + a.apellido AS Autor,
-                    c.nombreCategoria AS Categoría
-                FROM Libro l
-                INNER JOIN Editorial e ON e.idEditorial = l.id_editorial
-                INNER JOIN Autor a ON a.idAutor = l.id_autor
-                INNER JOIN Categoria c ON c.idCategoria = l.id_categoria

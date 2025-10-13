@@ -5,6 +5,7 @@ using System.Data.SqlClient;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Modelos.ConexionDB;
 using Vistas.Formularios;
 
 namespace Vistas
@@ -19,14 +20,11 @@ namespace Vistas
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            
-            string cadenaConexion = "Data Source = Lenovo\\SQLEXPRESS; Initial Catalog = SGBM2AS; Integrated Security = True";
 
             try
             {
-                using (SqlConnection con = new SqlConnection(cadenaConexion))
+                using (SqlConnection con = Conexion.Conectar())
                 {
-                    con.Open();
 
                     SqlCommand cmd = new SqlCommand("sp_existeUsuario", con);
                     cmd.CommandType = CommandType.StoredProcedure;

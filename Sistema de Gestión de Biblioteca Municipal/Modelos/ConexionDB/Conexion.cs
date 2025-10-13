@@ -10,8 +10,8 @@ namespace Modelos.ConexionDB
 {
     public class Conexion
     {
-        //private static string servidor = "Orlando\\SQLEXPRESS";
-        private static string servidor = "Lenovo\\SQLEXPRESS";
+        private static string servidor = "Orlando\\SQLEXPRESS";
+        //private static string servidor = "Lenovo\\SQLEXPRESS";
         private static string baseDatos = "SGBM2AS";
 
         public static SqlConnection Conectar()

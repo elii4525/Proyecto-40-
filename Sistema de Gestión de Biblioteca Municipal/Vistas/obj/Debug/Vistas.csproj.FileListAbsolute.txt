@@ -56,3 +56,5 @@ C:\Users\danie\OneDrive\Desktop\Proyecto-40-\Sistema de Gestión de Biblioteca M
 C:\Users\perez\OneDrive\Desktop\Proyecto-40-\Sistema de Gestión de Biblioteca Municipal\Vistas\obj\Debug\Vistas.exe.config
 C:\Users\perez\OneDrive\Desktop\Proyecto-40-\Sistema de Gestión de Biblioteca Municipal\Vistas\obj\Debug\Vistas.Formularios.frmMenuUsuario.resources
 C:\Users\perez\OneDrive\Desktop\Proyecto-40-\Sistema de Gestión de Biblioteca Municipal\Vistas\obj\Debug\Vistas.Formularios.frmPrimerUsuario.resources
+C:\Users\danie\OneDrive\Desktop\Proyecto-40-\Sistema de Gestión de Biblioteca Municipal\Vistas\obj\Debug\Vistas.Formularios.frmMenuUsuario.resources
+C:\Users\danie\OneDrive\Desktop\Proyecto-40-\Sistema de Gestión de Biblioteca Municipal\Vistas\obj\Debug\Vistas.Formularios.frmPrimerUsuario.resources
